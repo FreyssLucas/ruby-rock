@@ -1,0 +1,6 @@
+name: rock_manager
+description: "TODO: Describe the tool"
+version: 0.0.0
+changes:
+  - version: 0.0.0
+    description: Initial release

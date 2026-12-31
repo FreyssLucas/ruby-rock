@@ -1,0 +1,20 @@
+= rock_manager Documentation
+
+:title_name: rock_manager
+:tool_version: 0.0.0
+
+
+== Evolution
+
+[cols="1,2", options="header"]
+|===
+| Version | Changes
+
+| 0.0.0
+| Initial release
+|===
+
+
+== Description
+
+TODO: Describe the tool
